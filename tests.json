@@ -1,0 +1,27 @@
+[
+  {
+    "name": "获取用户列表",
+    "url": "https://jsonplaceholder.typicode.com/users",
+    "method": "GET",
+    "timeout": 10
+  },
+  {
+    "name": "获取单个用户",
+    "url": "https://jsonplaceholder.typicode.com/users/1",
+    "method": "GET",
+    "timeout": 10
+  },
+  {
+    "name": "创建用户",
+    "url": "https://jsonplaceholder.typicode.com/users",
+    "method": "POST",
+    "data": {
+      "name": "Test User",
+      "email": "test@example.com"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "timeout": 10
+  }
+]
